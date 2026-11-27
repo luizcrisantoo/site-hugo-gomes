@@ -1,0 +1,32 @@
+/* Paleta das artes do Instagram @hugogomes.geriatria: verde-escuro + dourado */
+:root {
+  --brand: #2c5e4b;
+  --brand-strong: #255443;   /* botões: contraste AA com branco */
+  --brand-deep: #1c4033;
+  --gold: #c9a13b;
+  --wine: #1b3a2f;           /* títulos */
+  --wine-deep: #10261e;
+
+  --bg-1: #fbfaf6;
+  --bg-2: #f5f2e8;
+  --bg-3: #ece7d7;
+  --bg-4: #2a5947;
+  --bg-5: #214838;
+  --bg-6: #18382b;
+  --bg-7: #10261e;
+
+  --text: #22302a;
+  --text-muted: #55625b;
+  --text-on-dark: #f6f3ea;
+  --text-on-dark-muted: #d9e3dc;
+  --line: #e4dfcf;
+
+  --font-title: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(27, 58, 47, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
