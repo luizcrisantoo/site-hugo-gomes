@@ -49,6 +49,31 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { waMenu.classList.remove('is-open'); waBtn.setAttribute('aria-expanded', 'false'); } });
   }
 
+
+  // Botões por serviço: abrem a escolha de unidade com a mensagem do serviço
+  var menu = document.getElementById('wa-menu');
+  var links = menu ? menu.querySelectorAll('a') : [];
+  var nums = ['558133140465', '5581997350394'];
+  var units = ['Recife', 'Surubim'];
+  function setTopic(topic) {
+    links.forEach(function (a, i) {
+      var msg = topic
+        ? 'Olá! Gostaria de agendar uma consulta com o Dr. Hugo Gomes em ' + units[i] + ' sobre ' + topic + '.'
+        : 'Olá! Gostaria de agendar uma consulta com o Dr. Hugo Gomes em ' + units[i] + '.';
+      a.href = 'https://wa.me/' + nums[i] + '?text=' + encodeURIComponent(msg);
+    });
+  }
+  document.querySelectorAll('.js-unit').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setTopic(b.getAttribute('data-topic'));
+      menu.classList.add('is-open');
+      var wb = document.getElementById('wa-btn'); if (wb) wb.setAttribute('aria-expanded', 'true');
+    });
+  });
+  var wbtn = document.getElementById('wa-btn');
+  if (wbtn) wbtn.addEventListener('click', function () { setTopic(''); });
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

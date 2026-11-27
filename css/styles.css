@@ -280,3 +280,7 @@ button.wa-float { cursor: pointer; }
 .about .eyebrow, .about .media__title, .unit__place, .about__list svg, .address svg { color: #e8cb7e; }
 
 .hero__photo img { object-position: 50% 20%; }
+
+/* Botão de WhatsApp por serviço (padrão) */
+.treatment__cta { margin-top: 18px; min-height: 44px; padding: 10px 18px; font-size: .9rem; justify-self: start; align-self: end; }
+.treatments__grid .treatment { grid-template-rows: auto auto 1fr auto auto; }
